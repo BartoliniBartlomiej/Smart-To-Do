@@ -1,0 +1,4 @@
+module CppLogic {
+    header "Logic.hpp"
+    export *
+}
